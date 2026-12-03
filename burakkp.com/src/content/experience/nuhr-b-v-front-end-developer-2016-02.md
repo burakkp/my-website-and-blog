@@ -2,7 +2,7 @@
 role: "Front End Developer"
 company: "Nuhr B.V."
 location: "Amsterdam, Netherlands"
-start: "2016-03"
+start: "2016-02"
 end: "2017-10"
 ---
 

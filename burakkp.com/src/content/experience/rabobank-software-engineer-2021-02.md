@@ -2,7 +2,7 @@
 role: "Software Engineer"
 company: "Rabobank"
 location: "Utrecht, Netherlands"
-start: "2021-03"
+start: "2021-02"
 end: "2022-06"
 ---
 
